@@ -1,0 +1,38 @@
+# Node
+node_modules/
+**/node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+out/
+**/build/
+
+# Environment
+.env
+.env.*
+
+# OS and Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Lockfiles (optional)
+package-lock.json
+yarn.lock
+
+# Misc
+coverage/
+.parcel-cache/
+/.turbo/
+
+# If you have frontend/admin build folders
+/frontend/build/
+/admin/build/
